@@ -1,0 +1,11 @@
+# Signing keys must never get here
+*.pem
+*.key
+*.p8
+*.der
+.env
+
+# Firmware is published in Releases, not committed
+*.bin
+*.elf
+*.map
